@@ -14,6 +14,8 @@
   "book.meridian_witch.brew_arts.note": "药瓶拿在主手；被打断不耗药",
   "volume.meridian_witch.guard": "养",
   "volume.meridian_witch.seed": "引",
+  "item.meridian_witch.guard_scroll": "行药诀·养",
+  "item.meridian_witch.seed_scroll": "行药诀·引",
   "technique.meridian_witch.imbibe": "服药",
   "technique.meridian_witch.imbibe.note": "喝苦黄膏或聚气汤：药力更强、更久，反胃减半",
   "technique.meridian_witch.anoint": "敷药",

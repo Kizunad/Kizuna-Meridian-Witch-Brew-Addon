@@ -14,6 +14,8 @@
   "book.meridian_witch.brew_arts.note": "Hold the brew in the main hand. An interrupted cast keeps the brew.",
   "volume.meridian_witch.guard": "Nurture",
   "volume.meridian_witch.seed": "Seed",
+  "item.meridian_witch.guard_scroll": "Brew Arts·Nurture",
+  "item.meridian_witch.seed_scroll": "Brew Arts·Seed",
   "technique.meridian_witch.imbibe": "Imbibe",
   "technique.meridian_witch.imbibe.note": "drink Bitter Yellow Paste or Qi Gathering Soup: stronger, longer, with half the nausea",
   "technique.meridian_witch.anoint": "Anoint",
