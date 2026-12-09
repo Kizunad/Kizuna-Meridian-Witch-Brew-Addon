@@ -1,0 +1,337 @@
+{
+  "title": "technique.meridian_witch.lob_seed",
+  "camera": {
+    "yaw": 14,
+    "pitch": 12,
+    "zoom": 0.85,
+    "focus": [
+      4.75,
+      1.7,
+      1.5
+    ]
+  },
+  "blocks": [
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hero",
+      "type": "player",
+      "at": [
+        2.0,
+        1,
+        1.5
+      ],
+      "yaw": -90,
+      "main_hand": "minecraft:splash_potion"
+    },
+    {
+      "id": "target",
+      "type": "minecraft:armor_stand",
+      "at": [
+        7.5,
+        1,
+        1.5
+      ],
+      "yaw": 90
+    }
+  ],
+  "steps": [
+    {
+      "text": "demo.meridian_witch.lob_seed.stance",
+      "ticks": 30,
+      "actions": [
+        {
+          "do": "key",
+          "key": "key.meridian_combat.stance",
+          "label": "key.meridian_combat.stance",
+          "press_at": 0.5
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_lob_seed",
+          "progress": [
+            0,
+            0
+          ],
+          "from": 0.5
+        }
+      ]
+    },
+    {
+      "text": "demo.meridian_witch.lob_seed.press",
+      "ticks": 70,
+      "actions": [
+        {
+          "do": "key",
+          "key": "$technique_key",
+          "label": "$technique_slot",
+          "press_at": 0.143
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_lob_seed",
+          "progress": [
+            0,
+            1.0
+          ],
+          "from": 0.143,
+          "to": 0.771
+        },
+        {
+          "do": "item",
+          "item": "minecraft:splash_potion",
+          "path": [
+            [
+              2.5,
+              2.6,
+              1.5
+            ],
+            [
+              7.5,
+              1.4,
+              1.5
+            ]
+          ],
+          "arc": 2.0,
+          "size": 0.7,
+          "from": 0.429,
+          "to": 0.629
+        },
+        {
+          "do": "particles",
+          "kind": "splash",
+          "at": [
+            7.5,
+            2.0,
+            1.5
+          ],
+          "spread": [
+            0.4,
+            0.5,
+            0.4
+          ],
+          "count": 14,
+          "from": 0.629,
+          "to": 0.771
+        },
+        {
+          "do": "highlight",
+          "box": [
+            7,
+            1,
+            1,
+            7,
+            2,
+            1
+          ],
+          "tone": "note",
+          "label": "demo.meridian_witch.lob_seed.label.effect",
+          "from": 0.629
+        }
+      ],
+      "detail": "demo.meridian_witch.lob_seed.press.detail"
+    },
+    {
+      "text": "demo.meridian_witch.lob_seed.note",
+      "detail": "demo.meridian_witch.lob_seed.note.detail",
+      "ticks": 50,
+      "actions": []
+    }
+  ]
+}

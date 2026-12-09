@@ -1,0 +1,334 @@
+{
+  "title": "technique.meridian_witch.spray_trigger",
+  "camera": {
+    "yaw": 14,
+    "pitch": 12,
+    "zoom": 0.85,
+    "focus": [
+      4.75,
+      1.7,
+      1.5
+    ]
+  },
+  "blocks": [
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        4,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        5,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        6,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        7,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        8,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hero",
+      "type": "player",
+      "at": [
+        2.0,
+        1,
+        1.5
+      ],
+      "yaw": -90,
+      "main_hand": "minecraft:potion"
+    },
+    {
+      "id": "target",
+      "type": "minecraft:armor_stand",
+      "at": [
+        7.5,
+        1,
+        1.5
+      ],
+      "yaw": 90
+    }
+  ],
+  "steps": [
+    {
+      "text": "demo.meridian_witch.spray_trigger.stance",
+      "ticks": 30,
+      "actions": [
+        {
+          "do": "key",
+          "key": "key.meridian_combat.stance",
+          "label": "key.meridian_combat.stance",
+          "press_at": 0.5
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_spray_trigger",
+          "progress": [
+            0,
+            0
+          ],
+          "from": 0.5
+        }
+      ]
+    },
+    {
+      "text": "demo.meridian_witch.spray_trigger.press",
+      "ticks": 78,
+      "actions": [
+        {
+          "do": "key",
+          "key": "$technique_key",
+          "label": "$technique_slot",
+          "press_at": 0.128
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_spray_trigger",
+          "progress": [
+            0,
+            1.0
+          ],
+          "from": 0.128,
+          "to": 0.795
+        },
+        {
+          "do": "particles",
+          "kind": "splash",
+          "at": [
+            2.9,
+            2.5,
+            1.5
+          ],
+          "spread": [
+            0.5,
+            0.2,
+            0.3
+          ],
+          "count": 14,
+          "from": 0.538,
+          "to": 0.667
+        },
+        {
+          "do": "particles",
+          "kind": "splash",
+          "at": [
+            7.5,
+            2.0,
+            1.5
+          ],
+          "spread": [
+            0.4,
+            0.5,
+            0.4
+          ],
+          "count": 14,
+          "from": 0.538,
+          "to": 0.667
+        },
+        {
+          "do": "highlight",
+          "box": [
+            7,
+            1,
+            1,
+            7,
+            2,
+            1
+          ],
+          "tone": "note",
+          "label": "demo.meridian_witch.spray_trigger.label.effect",
+          "from": 0.538
+        }
+      ],
+      "detail": "demo.meridian_witch.spray_trigger.press.detail"
+    },
+    {
+      "text": "demo.meridian_witch.spray_trigger.note",
+      "detail": "demo.meridian_witch.spray_trigger.note.detail",
+      "ticks": 50,
+      "actions": []
+    }
+  ]
+}

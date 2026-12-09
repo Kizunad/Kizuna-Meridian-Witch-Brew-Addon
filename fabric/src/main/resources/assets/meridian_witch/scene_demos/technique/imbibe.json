@@ -1,0 +1,198 @@
+{
+  "title": "technique.meridian_witch.imbibe",
+  "camera": {
+    "yaw": 22,
+    "pitch": 12,
+    "zoom": 1.35,
+    "focus": [
+      2.5,
+      1.6,
+      1.5
+    ]
+  },
+  "blocks": [
+    {
+      "at": [
+        1,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        1,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        2,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        0
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        1
+      ],
+      "state": "minecraft:smooth_stone"
+    },
+    {
+      "at": [
+        3,
+        0,
+        2
+      ],
+      "state": "minecraft:smooth_stone"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hero",
+      "type": "player",
+      "at": [
+        2.5,
+        1,
+        1.5
+      ],
+      "yaw": -90,
+      "main_hand": "minecraft:potion"
+    }
+  ],
+  "steps": [
+    {
+      "text": "demo.meridian_witch.imbibe.stance",
+      "ticks": 30,
+      "actions": [
+        {
+          "do": "key",
+          "key": "key.meridian_combat.stance",
+          "label": "key.meridian_combat.stance",
+          "press_at": 0.5
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_imbibe",
+          "progress": [
+            0,
+            0
+          ],
+          "from": 0.5
+        }
+      ]
+    },
+    {
+      "text": "demo.meridian_witch.imbibe.press",
+      "ticks": 126,
+      "actions": [
+        {
+          "do": "key",
+          "key": "$technique_key",
+          "label": "$technique_slot",
+          "press_at": 0.079
+        },
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_imbibe",
+          "progress": [
+            0,
+            1.0
+          ],
+          "from": 0.079,
+          "to": 0.873
+        },
+        {
+          "do": "highlight",
+          "box": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "tone": "note",
+          "label": "demo.meridian_witch.imbibe.label.effect",
+          "from": 0.587
+        },
+        {
+          "do": "particles",
+          "kind": "spark",
+          "at": [
+            2.5,
+            2.2,
+            1.5
+          ],
+          "spread": [
+            0.3,
+            0.3,
+            0.3
+          ],
+          "count": 8,
+          "from": 0.587,
+          "to": 0.651
+        }
+      ],
+      "detail": "demo.meridian_witch.imbibe.press.detail"
+    },
+    {
+      "text": "demo.meridian_witch.imbibe.note",
+      "ticks": 50,
+      "actions": [
+        {
+          "do": "pose",
+          "actor": "hero",
+          "driver": "player_animation",
+          "animation": "witch_imbibe",
+          "progress": [
+            1,
+            1
+          ]
+        }
+      ],
+      "detail": "demo.meridian_witch.imbibe.note.detail"
+    }
+  ]
+}
