@@ -506,6 +506,12 @@ definitions {
     minimum_count: 1
     maximum_count: 16
   }
+  body_scaling {
+    slot_ids: "muscles"
+    ability: BURST
+    minimum { value: 0.8 unit: RATIO }
+    maximum { value: 1.3 unit: RATIO }
+  }
   cost {
     qi {
       slot_id: "meridians"
